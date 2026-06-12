@@ -32989,5 +32989,12 @@
     "author": "huangyaoting",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Turn bare URLs into Apple-style rich link cards in Reading view, Live Preview, and Canvas, with adaptive layouts, dominant-color tinting, and offline image caching.",
     "repo": "groundfic/link-card-preview"
+  },
+  {
+    "id": "focus-session-tracker",
+    "name": "Focus Tracker",
+    "author": "Kunal1522",
+    "description": "Log focus sessions on a 90-day heatmap. No goals or timers — just a calm record of what you did.",
+    "repo": "Kunal1522/obsidian-focus-tracker"
   }
 ]
